@@ -1,16 +1,19 @@
+<!-- Developer: Michael Heflin-Williams -->
+<!-- correction is made on lines 29-30 as cta-section is now within the hero-section and is not needed as a separate section -->
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Basic Website</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Navbar Example</title>
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <nav class="navbar">
       <div class="nav-container">
         <div class="logo">JS Course</div>
-        <div class="menu=toggle" onclick="toggleMenu()">☰</div> <!-- Shouldn't Menu be in the div as id for js? -->
+        <!-- <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">☰</button> -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
         <ul class="nav-links" id="navMenu">
           <li>
             <a href="#" id>Home</a>
@@ -27,7 +30,7 @@
     <!-- HERO WILL LOAD HERE -->
     <div id="hero-section"></div>
     <!-- CTA WILL LOAD HERE -->
-    <div id="cta-section"></div>
+    <!-- <div id="cta-section"></div> -->
     <script src="./js/script.js"></script>
   </body>
 </html>
